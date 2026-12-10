@@ -1,9 +1,8 @@
-
 import pandas as pd
 import unicodedata
 
 def tirar_acentos(texto):
-    texto =unicodedata.normalize("NFKD", str(texto))
+    texto = unicodedata.normalize("NFKD", str(texto))
     return "".join(c for c in texto if not unicodedata.combining(c))
 
 def limpar_valor(valor):
